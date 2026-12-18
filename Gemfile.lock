@@ -371,6 +371,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   debug
+  foobara (<= 2.0.0)
   foobify-rails-app
   image_processing (~> 1.2)
   kamal
