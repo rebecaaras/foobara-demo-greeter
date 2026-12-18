@@ -107,6 +107,21 @@ GEM
     ffi (1.17.4-arm-linux-musl)
     ffi (1.17.4-x86_64-linux-gnu)
     ffi (1.17.4-x86_64-linux-musl)
+    foobara (0.8.2)
+      foobara-lru-cache (< 2.0.0)
+      foobara-util (< 2.0.0)
+      inheritable-thread-vars (< 2.0.0)
+    foobara-files-generator (0.2.5)
+      foobara (>= 0.1.1, < 2.0.0)
+    foobara-lru-cache (1.0.0)
+    foobara-sh-cli-connector (1.1.5)
+      foobara (>= 0.1.1, < 2.0.0)
+      foobara-files-generator (< 2.0.0)
+    foobara-util (1.1.1)
+    foobify-rails-app (0.0.13)
+      foobara (>= 0.3.0, < 2.0.0)
+      foobara-files-generator (< 2.0.0)
+      foobara-sh-cli-connector (< 2.0.0)
     fugit (1.14.0)
       et-orbi (~> 1.4)
       raabro (~> 1.4)
@@ -117,6 +132,7 @@ GEM
     image_processing (1.14.0)
       mini_magick (>= 4.9.5, < 6)
       ruby-vips (>= 2.0.17, < 3)
+    inheritable-thread-vars (0.0.3)
     io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -355,6 +371,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   debug
+  foobify-rails-app
   image_processing (~> 1.2)
   kamal
   puma (>= 5.0)
@@ -406,10 +423,17 @@ CHECKSUMS
   ffi (1.17.4-arm-linux-musl) sha256=9d4838ded0465bef6e2426935f6bcc93134b6616785a84ffd2a3d82bc3cf6f95
   ffi (1.17.4-x86_64-linux-gnu) sha256=9d3db14c2eae074b382fa9c083fe95aec6e0a1451da249eab096c34002bc752d
   ffi (1.17.4-x86_64-linux-musl) sha256=3fdf9888483de005f8ef8d1cf2d3b20d86626af206cbf780f6a6a12439a9c49e
+  foobara (0.8.2) sha256=0b87ed050a7f40274b3ad2bdfc15cc51b6082c09290a8c0da4355c9216a7a294
+  foobara-files-generator (0.2.5) sha256=d7ae211b1936ad1f8bf742cfeb56fffaf0afd03e42a7e0a8081bb8aa53b14e26
+  foobara-lru-cache (1.0.0) sha256=ff9716e011a4642382dc0e1fd7a80751134b1fbf97d180fd333472a5d20f2029
+  foobara-sh-cli-connector (1.1.5) sha256=7166763a5ccb9e6b3bacb7bbf4bcb7b17eb2176d91067e64655af8e49a239ca5
+  foobara-util (1.1.1) sha256=d4f37678a817a6486c032e975997eeda56399e9b47d7ea175bdb798e8a873400
+  foobify-rails-app (0.0.13) sha256=62c42768633d41867a675fde4dc214305f5815ed18b752679f3e16754cb7765b
   fugit (1.14.0) sha256=e311a9cc85a54bb67649df45060e721282a1e2c8ebad40e41874a3a7d576f37e
   globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   image_processing (1.14.0) sha256=754cc169c9c262980889bec6bfd325ed1dafad34f85242b5a07b60af004742fb
+  inheritable-thread-vars (0.0.3) sha256=2fe4296a625a0abd8174e39003a0a5a6635def31ddfe2c229921a219ba9e0724
   io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
